@@ -58,7 +58,7 @@ keyvars::= [&key {var | ({var | (keyword var)}
 
 The optional and keyword sections of an argument specification lambda
 list are similar to the respective sections in the destructuring
-lambda list used by *destructuring-bind*.
+lambda list used by [*destructuring-bind*](http://www.lispworks.com/documentation/HyperSpec/Body/03_de.htm).
 
 The *&others* and *&rest* lambda list keywords perform a different
 function. This is shown in the following example.
