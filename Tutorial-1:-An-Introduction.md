@@ -48,7 +48,7 @@ The template function system provides the macro
          (values)))))
 ```
 
-A template function also requires a ~function-type-function~ which
+A template function also requires a *function-type-function* which
 generates a function type specifier according to an *argument
 specification*.
 
