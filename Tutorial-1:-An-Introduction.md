@@ -81,8 +81,12 @@ specialization.
 The following introduces more specializations
 
 ```lisp
-(require-instantiations (a-plus-b ((simple-array double-float) (simple-array double-float) (simple-array double-float))
-                                  ((simple-array single-float) (simple-array single-float) (simple-array single-float))))
+(require-instantiations (a-plus-b ((simple-array double-float)
+                                     (simple-array double-float)
+                                     (simple-array double-float))
+                                  ((simple-array single-float)
+                                     (simple-array single-float)
+                                     (simple-array single-float))))
 ```
 
 The example below shows the most specific specialization being
@@ -91,8 +95,10 @@ selected at runtime.
 ```lisp
 (defun runtime-example (size element-type initial-a initial-b)
   (let* ((c (make-array size :element-type element-type))
-         (a (make-array size :element-type element-type :initial-element initial-a))
-         (b (make-array size :element-type element-type :initial-element initial-b)))
+         (a (make-array size :element-type element-type
+                             :initial-element initial-a))
+         (b (make-array size :element-type element-type
+                             :initial-element initial-b)))
     (a-plus-b c a b)))
 
 (runtime-example 2 't 1 2)
@@ -130,8 +136,10 @@ Timing the different implementations is done with the following code.
          (initial-a 1d0)
          (initial-b 2d0)
          (count 10000)
-         (a (make-array size :element-type element-type :initial-element initial-a))
-         (b (make-array size :element-type element-type :initial-element initial-b))
+         (a (make-array size :element-type element-type
+                             :initial-element initial-a))
+         (b (make-array size :element-type element-type
+                             :initial-element initial-b))
          (c (make-array size :element-type element-type)))
     (flet ((run-general ()
              (format t "~&General timing.~%")
