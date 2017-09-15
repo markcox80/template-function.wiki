@@ -69,7 +69,7 @@ Inserting a template function in the global environment with the name
 
 There are no specializations associated with the template function
 yet. Specializations are instantiated by the user using macro
-~require-instantation~ (or *require-instantiations*).
+*require-instantation* (or *require-instantiations*).
 
 The following requests the most general a-plus-b
 specialization.
