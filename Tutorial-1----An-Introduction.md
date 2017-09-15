@@ -1,6 +1,3 @@
-Tutorial 1 - An Introduction
-============================
-
 This tutorial shows how to use the template function system to improve
 the performance of a function which performs element wise addition of
 two arrays. The original function *general-a-plus-b*, defined for
