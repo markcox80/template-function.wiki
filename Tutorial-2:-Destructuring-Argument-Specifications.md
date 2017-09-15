@@ -2,7 +2,7 @@ This tutorial covers the macro
 *destructuring-argument-specification*. It provides a convenient way
 to destructure a function argument specification.
 
-Before outlining the macro, we first formally define an argument
+Before outlining the macro, we first define an argument
 specification.
 
 ```
