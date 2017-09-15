@@ -3,8 +3,7 @@ This tutorial covers the macro
 to destructure a function argument specification.
 
 Before outlining the macro, we first formally define an argument
-specification. A list denoting an argument specification must have the
-following syntax
+specification.
 
 ```
 argspec::= (typespec* [&rest typespec] [&key (keyword typespec)])
