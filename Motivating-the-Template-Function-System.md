@@ -165,9 +165,9 @@ strategies like
 or the
 [Alternating Direction Method of Multipliers](http://web.stanford.edu/~boyd/papers/admm_distr_stats.html).
 
-All of these problems follow the same pattern, a function that
-can be inlined (a lambda form), a set of specializations and a
-dispatch function (runtime and/or compile time).
+All of these problems would require a function that can be inlined
+(a lambda form), a set of specializations and a dispatch function
+(runtime and/or compile time).
 
 The purpose of the template function system is to simplify the
 implementation of such problems. The system is responsible for
