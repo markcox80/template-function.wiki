@@ -45,7 +45,7 @@ input array *m*.
 The common lisp type
 [*real*](http://www.lispworks.com/documentation/HyperSpec/Body/t_real.htm) is
 a super type of a great number of types including the floating point
-types *short-float*, *single-float*, *double-float* and *long-float*.
+types [*short-float*, *single-float*, *double-float* and *long-float*](http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm#short-float).
 
 The common lisp specification allows two or more floating point types
 to be implemented using a single representation. However, we assume
