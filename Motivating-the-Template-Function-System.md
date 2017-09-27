@@ -47,15 +47,11 @@ The common lisp type
 a super type of a great number of types including the floating point
 types [*short-float*, *single-float*, *double-float* and *long-float*](http://www.lispworks.com/documentation/HyperSpec/Body/t_short_.htm#short-float).
 
-The common lisp specification allows two or more floating point types
-to be implemented using a single representation. However, we assume
-that an implementation provides a unique representation for each
-floating point type.
-
-The possibility of different floating point representations will
-impact the performance of the function *nsolve* as the addition and
-subtraction functions must consider the representation at
-runtime. This is confirmed empirically with the following code.
+Common lisp specification allows an implementation to provide a unique
+representation for each floating point type. This will impact the performance
+of the function *nsolve* as the addition and subtraction functions must
+consider the representation at runtime. This is confirmed empirically by
+evaluating the following code in SBCL.
 
 ```lisp
 (defun time-nsolve ()
