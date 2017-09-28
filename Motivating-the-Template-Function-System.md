@@ -134,7 +134,7 @@ to double floats is
 ;;   0 bytes consed
 ```
 
-The reduction in time is obviously more preferable. Also note that the
+The reduction in time is obviously preferable. Also note that the
 amount of consing has reduced to zero.
 
 Unfortunately, improving performance has introduced a number of other
